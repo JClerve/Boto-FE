@@ -1,0 +1,102 @@
+export const PRODUCTS = [
+  {
+    id: 1,
+    name: "VOID OVERSIZED",
+    price: 89,
+    category: "Oversized",
+    sizes: ["S", "M", "L", "XL"],
+    colors: ["#000000", "#1a1a1a", "#4a4a4a"],
+    images: ["https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80"],
+    description: "Heavyweight cotton oversized tee with dropped shoulders and vintage wash.",
+    badge: "BESTSELLER",
+    stock: 45,
+    sales: 120,
+    offer: 0,
+    isNew: false
+  },
+  {
+    id: 2,
+    name: "STENCIL LOGO",
+    price: 75,
+    category: "Graphic",
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    colors: ["#000000", "#ffffff"],
+    images: ["https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80"],
+    description: "Minimal stencil logo print on premium organic cotton.",
+    badge: null,
+    stock: 30,
+    sales: 85,
+    offer: 10,
+    isNew: true
+  },
+  {
+    id: 3,
+    name: "RAW HEM BOX",
+    price: 95,
+    category: "Box Fit",
+    sizes: ["M", "L", "XL"],
+    colors: ["#2d2d2d", "#8b4513"],
+    images: ["https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80"],
+    description: "Box fit construction with raw hem edges and heavy enzyme wash.",
+    badge: "NEW",
+    stock: 20,
+    sales: 45,
+    offer: 0,
+    isNew: true
+  },
+  {
+    id: 4,
+    name: "DISTRESSED ARCH",
+    price: 110,
+    category: "Vintage",
+    sizes: ["S", "M", "L"],
+    colors: ["#000000", "#1f1f1f"],
+    images: ["https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&q=80"],
+    description: "Custom distressing throughout with cracked vintage graphic.",
+    badge: "LIMITED",
+    stock: 15,
+    sales: 200,
+    offer: 15,
+    isNew: false
+  },
+  {
+    id: 5,
+    name: "TECHNICAL LAYER",
+    price: 125,
+    category: "Performance",
+    sizes: ["S", "M", "L", "XL"],
+    colors: ["#000000", "#222222"],
+    images: ["https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800&q=80"],
+    description: "Moisture-wicking technical fabric with reflective details.",
+    badge: null,
+    stock: 25,
+    sales: 60,
+    offer: 0,
+    isNew: false
+  },
+  {
+    id: 6,
+    name: "RELIEF PRINT STUD",
+    price: 85,
+    category: "Graphic",
+    sizes: ["M", "L", "XL", "XXL"],
+    colors: ["#000000", "#333333", "#666666"],
+    images: ["https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80"],
+    description: "High-density relief print with stud embellishments.",
+    badge: null,
+    stock: 35,
+    sales: 75,
+    offer: 0,
+    isNew: false
+  }
+];
+
+export const SALES_DATA = [
+  { date: '2024-01-20', amount: 1200, orders: 8 },
+  { date: '2024-01-21', amount: 2450, orders: 15 },
+  { date: '2024-01-22', amount: 1800, orders: 12 },
+  { date: '2024-01-23', amount: 3200, orders: 22 },
+  { date: '2024-01-24', amount: 2800, orders: 18 },
+  { date: '2024-01-25', amount: 4100, orders: 28 },
+  { date: '2024-01-26', amount: 3600, orders: 24 }
+];
